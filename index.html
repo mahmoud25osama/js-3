@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+
+<body>
+    <!-- task one -->
+    <div id="task-manager">
+        <h2>My Tasks</h2>
+        <div class="input-container">
+            <input type="text" id="task-input" placeholder="Enter a new task..." />
+            <input type="date" id="task-due-date" />
+            <button class="btn" id="add-task-btn">Add Task</button>
+        </div>
+        <ul id="task-list"></ul>
+    </div>
+    <!-- task two -->
+    <div id="profile-section">
+        <h2>User Profile</h2>
+        <button class="btn" id="get-user-btn">Get Random User</button>
+        <div id="profile-card"></div>
+    </div>
+    <!-- task three -->
+        <div id="timed-events">
+            <h2>Notifications & Timer</h2>
+            <p>A special welcome message will appear in 3 seconds!</p>
+            <div id="timer-display">10</div>
+            <div class="button-container">
+                <button class="btn"  id="start-timer-btn">Start Countdown</button>
+                <button class="btn" id="reset-timer-btn">Reset Timer</button>
+            </div>
+        </div>
+        <div class="theme-preferences">
+        <h2>Theme Preferences</h2>
+        <p>Choose your preferred theme. Your selection will be saved using cookies!</p>
+        <div class="theme-buttons">
+            <button class="btn" id="dark-mode-btn">Dark Mode</button>
+            <button class="btn" id="light-mode-btn">Light Mode</button>
+        </div>
+    </div>
+    <script src="task-1.js"></script>
+    <script src="task-2.js"></script>
+    <script src="task-3.js"></script>
+</body>
+
+</html>
